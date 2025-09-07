@@ -1,0 +1,7 @@
+Healthy
+Bacterial_Spot
+Fungal_Infection
+Viral_Disease
+Nutrient_Deficiency
+Pest_Damage
+Unknown_Disease
